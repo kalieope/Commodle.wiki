@@ -9,8 +9,6 @@ The `ReviewPage` component retrieves and displays a list of reviews from the bac
 - [Styles](#styles)
 - [State Variables](#state-variables)
 - [Component Structure](#component-structure)
-- [Usage](#usage)
-- [Notes](#notes)
 
 ---
 
