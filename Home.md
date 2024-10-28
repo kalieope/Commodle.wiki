@@ -26,27 +26,27 @@ To install and run this project locally, follow these steps:
 3. Install the dependencies:
     ```sh
     npm install
-@mapbox/mapbox-gl-geocoder,
-@mapbox/search-js-react,
-@react-google-maps/api,
-@testing-library/jest-dom,
-@testing-library/react,
-@testing-library/user-event,
-@vis.gl/react-google-maps,
-axios,
-firebase,
-mapbox-gl,
-react,
-react-dom,
-react-icons,
-react-map-gl,
-react-router-dom,
-react-scripts,
-react-simple-star-rating,
-react-toastify,
-reactjs-popup,
-reactstrap,
-web-vitals
+    @mapbox/mapbox-gl-geocoder,
+    @mapbox/search-js-react,
+    @react-google-maps/api,
+    @testing-library/jest-dom,
+    @testing-library/react,
+    @testing-library/user-event,
+    @vis.gl/react-google-maps,
+    axios,
+    firebase,
+    mapbox-gl,
+    react,
+    react-dom,
+    react-icons,
+    react-map-gl,
+    react-router-dom,
+    react-scripts,
+    react-simple-star-rating,
+    react-toastify,
+    reactjs-popup,
+    reactstrap,
+    web-vitals
     ```
 4. Instlal SqlAlchemy:
     ```sh
