@@ -1,0 +1,28 @@
+# Index.js Documentation
+
+This file serves as the entry point for a React application utilizing React Router for navigation and context for authentication. 
+
+## Imports
+
+The following modules and components are imported:
+
+- **React**: The core library for building user interfaces.
+- **createRoot**: A method from `react-dom/client` for rendering the React component tree.
+- **createBrowserRouter, RouterProvider, Route, Outlet**: Components from `react-router-dom` for setting up routing in the application.
+- **NavBar**: A component that renders the navigation bar.
+- **Page Components**: Various page components like `AboutPage`, `FavoritesPage`, `Map`, `Signup`, `Login`, `ReviewPage`, `AccountPage`, and `Review` that represent different routes in the application.
+- **AuthProvider**: A context provider for managing authentication state across the application.
+- **ProtectedRoute**: A higher-order component that protects certain routes, ensuring that they are accessible only when a user is authenticated.
+- **CSS**: Styles for the navigation bar.
+
+## App Layout
+
+The `AppLayout` component defines the main structure of the application. It includes the `NavBar` and uses `<Outlet />` to render nested route components.
+
+```javascript
+const AppLayout = () => (
+  <>
+    <NavBar />
+    <Outlet />
+  </>
+);
