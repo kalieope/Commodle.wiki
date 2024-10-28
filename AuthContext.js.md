@@ -6,6 +6,12 @@ The `AuthContext` module provides a context-based authentication mechanism for m
 
 The `AuthContext` consists of a context provider (`AuthProvider`) and a custom hook (`useAuth`) that simplifies the process of accessing the authentication state and methods throughout the application.
 
+## Table of Contents
+
+- [Dependencies](#dependencies)
+- [Component Structure](#component-structure)
+- [Usage](#usage)
+
 ## Dependencies
 
 This module relies on the following libraries:
