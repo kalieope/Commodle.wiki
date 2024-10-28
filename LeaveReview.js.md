@@ -7,6 +7,7 @@ This documentation explains the purpose and functionality of each part of the `R
 - [Dependencies](#dependencies)
 - [Component Styles](#component-styles)
 - [Helper Functions](#helper-functions)
+- [Usage](#usage)
 
 ---
 
