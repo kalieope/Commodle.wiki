@@ -7,13 +7,6 @@ This documentation explains the purpose and functionality of each part of the `R
 - [Dependencies](#dependencies)
 - [Component Styles](#component-styles)
 - [Helper Functions](#helper-functions)
-- [Component: Review](#component-review)
-  - [State Variables](#state-variables)
-  - [Location and Navigation](#location-and-navigation)
-  - [Handlers](#handlers)
-    - [handleSubmit](#handlesubmit)
-    - [handleClick](#handleclick)
-  - [Render](#render)
 
 ---
 
