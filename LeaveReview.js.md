@@ -37,7 +37,7 @@ An object named `styles` contains inline CSS for various elements of the compone
 
 ## Helper Functions
 
-### checkuser
+### User Authentication Check
 - **Purpose**: Checks if the current user is authenticated using Firebase.
 - **Returns**: Boolean (`true` if authenticated, `false` otherwise).
 
@@ -50,3 +50,31 @@ function checkuser() {
     return true;
   }
 }
+```
+### Review Submission
+The **handleSubmit** function is triggered when the user submits the review form. It performs the following actions:
+1. Prevents the default form submission behavior.
+2. Checks if the user is authenticated.
+3. Sends a POST request to the backend API with the review details.
+4. Navigates back to the reviews page upon successful submission.
+```javascript
+const handleSubmit = async (e) => {
+  e.preventDefault();
+  // Additional code to handle submission
+};
+```
+## Usage
+To use the **Review** component, ensure that:
+ 1. Firebase authentication is properly set up.
+ 2. The backend API is accessible at the specified endpoint for submitting reviews.
+
+Example of including the **Review** component:
+```javascript
+import Review from './Review';
+
+const App = () => (
+  <div>
+    <Review />
+  </div>
+);
+```
