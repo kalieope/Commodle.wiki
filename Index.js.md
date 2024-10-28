@@ -34,6 +34,12 @@ The router is created using createBrowserRouter, defining the application's rout
   - /login: Renders the Login component.
   - /signup: Renders the Signup component.
 
+## Rendering
+The application is rendered into the DOM using createRoot. The AuthProvider wraps the RouterProvider, providing authentication context to the entire application.
+
+## Usage
+This file should be located in the root of your React application. It initializes the routing and authentication context required for the app to function correctly.
+
 ```javascript
 const AppLayout = () => (
   <>
