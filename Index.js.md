@@ -47,3 +47,20 @@ const AppLayout = () => (
     <Outlet />
   </>
 );
+
+const router = createBrowserRouter([
+  {
+    element: <AppLayout />,
+    children: [
+      { path: "/", element: <ProtectedRoute><Map /></ProtectedRoute> },
+      { path: "/about", element: <ProtectedRoute><AboutPage /></ProtectedRoute> },
+      { path: "/favorites", element: <ProtectedRoute><FavoritesPage /></ProtectedRoute> },
+      { path: "/login", element: <Login /> },
+      { path: "/signup", element: <Signup /> },
+      { path: "/reviews", element: <ProtectedRoute><ReviewPage /></ProtectedRoute> },
+      { path: "/account", element: <ProtectedRoute><AccountPage /></ProtectedRoute> },
+      { path: "/leavereview", element: <ProtectedRoute><Review /></ProtectedRoute> },
+    ],
+  },
+]);
+
