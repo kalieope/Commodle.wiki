@@ -19,6 +19,21 @@ The following modules and components are imported:
 
 The `AppLayout` component defines the main structure of the application. It includes the `NavBar` and uses `<Outlet />` to render nested route components.
 
+## Routing
+The router is created using createBrowserRouter, defining the application's routing structure. The routes include:
+
+- Protected Routes:
+  - /: Renders the Map component.
+  - /about: Renders the AboutPage component.
+  - /favorites: Renders the FavoritesPage component.
+  - /reviews: Renders the ReviewPage component.
+  - /account: Renders the AccountPage component.
+  - /leavereview: Renders the Review component.
+
+- Public Routes:
+  - /login: Renders the Login component.
+  - /signup: Renders the Signup component.
+
 ```javascript
 const AppLayout = () => (
   <>
