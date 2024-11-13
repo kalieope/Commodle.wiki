@@ -1,36 +1,36 @@
-#Overview
+# Overview
  - The AccountPage component represents a user’s account profile page in a web application built with React and Firebase Authentication. This page allows users to update preferences, view their favorites, reviews, and update their password.
 
-#Key Features:
-##User Preferences: The user can set and update various preferences such as gender, type, accessibility, floor, stall, and changing table.
-##Favorites: Displays a list of the user's favorite bathroom locations, including their names, ratings, and descriptions.
-##Reviews: Displays a list of reviews submitted by the user, including the review content and ratings.
-##Password Change: Allows users to change their account password.
-##Logout: Provides the functionality to log out of the account.
+# Key Features:
+## User Preferences: The user can set and update various preferences such as gender, type, accessibility, floor, stall, and changing table.
+## Favorites: Displays a list of the user's favorite bathroom locations, including their names, ratings, and descriptions.
+## Reviews: Displays a list of reviews submitted by the user, including the review content and ratings.
+## Password Change: Allows users to change their account password.
+## Logout: Provides the functionality to log out of the account.
 
-#Dependencies
+# Dependencies
  - This component uses the following dependencies:
 
   - React: JavaScript library for building user interfaces.
   - Firebase: Firebase Authentication and Firestore services for user authentication.
   - Axios: Promise-based HTTP client for making requests to the backend server.
 
-#Component Breakdown
-##State Variables
+# Component Breakdown
+## State Variables
  - newPassword: Stores the new password entered by the user when they wish to change it.
  - genderPreference, typePreference, accessPreference, floorPreference, stallPreference, tablePreference: Stores the selected preferences by the user.
  - favorites: Stores a list of the user's favorite bathrooms.
  - reviews: Stores a list of reviews left by the user.
  - allPrefs: Stores all preferences currently set for the user.
-##Firebase Authentication
+## Firebase Authentication
  - The component makes use of Firebase Authentication for user login and logout functionality. The getAuth function is used to get the current authenticated user.
 
-##API Requests (via Axios)
+## API Requests (via Axios)
  - POST /users/: Updates the user's preferences.
  - GET /UserFavorites/: Fetches the list of favorite bathroom locations for the authenticated user.
  - GET /reviews/user/: Fetches the reviews left by the authenticated user.
  - GET /users/yourpref/: Fetches the current preferences for the user.
-##Helper Functions
+## Helper Functions
  - checkuser(): Verifies if the user is logged in. If the user is not authenticated, an error message is logged, and the function returns false.
 
  - handlePrefChange(): Sends a POST request to the server with the current preferences (gender, type, access, floor, stall, table) to update the user's preferences in the database.
@@ -39,14 +39,14 @@
 
  - handleChangePassword(): Uses Firebase’s updatePassword() method to update the user's password, and logs them out afterward.
 
-##Effects (useEffect)
+## Effects (useEffect)
  - Fetching Favorites: Fetches the user's favorite locations using a GET request to the /UserFavorites/ API endpoint.
 
  - Fetching Reviews: Fetches the user's reviews using a GET request to the /reviews/user/ API endpoint.
 
  - Fetching Preferences: Fetches the user's current preferences from the /users/yourpref/ API endpoint.
 
-##JS Layout
+## JS Layout
  - The AccountPage component renders the following UI elements:
 
  -Profile Header:
@@ -66,7 +66,7 @@
  --Allows the user to input a new password to update their account password.
  --A "Change Password" button submits the new password to Firebase Authentication.
  
-##Styling
+## Styling
 -The component uses inline styles for quick, scoped styling. Below are some key styling elements:
 
  --headerStyle: Styles the profile header with centered text, large font size, and padding.
@@ -75,18 +75,18 @@
  --preferencesStyle: Styles the preferences section with padding, background color, and shadow.
  --favsStyle and reviewsStyle: Styles the favorites and reviews sections with scrollable containers, padding, and shadow.
  --allprefStyle: Styles the section showing the current preferences of the user.
-#Usage
- ##To use the AccountPage component:
+# Usage
+ ## To use the AccountPage component:
 
  -Ensure Firebase is initialized and user authentication is properly set up.
 
-##Install required dependencies:
+## Install required dependencies:
 
 ```bash
 npm install firebase axios react-router-dom
 ```
 
-##Place the AccountPage component within a route, such as:
+## Place the AccountPage component within a route, such as:
 
 ```javascript
 <Route path="/account" element={<AccountPage />} />
