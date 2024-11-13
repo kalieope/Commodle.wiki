@@ -21,8 +21,19 @@ The Mapbox API key is stored in the constant `key` and should be kept secure. In
 - **userLocation**: Stores the user’s current GPS coordinates.
 - **locationMarked**: Prevents the map from continually recentering on the user’s location.
 - **bathrooms**: Stores data fetched from the API about restroom locations.
+- **routing**: Draws a route between the user’s location and a clicked point.
+- **Filters**:Enables filtering of bathroom markers based on user-selected criteria
 
 ## Functions
+
+### `handleFavorite`
+Adds or removes a bathroom from the user’s favorites list by toggling its status via API calls.
+
+### `getRoute`
+Fetches route data from userLocation to clickedLocation using the Mapbox Directions API.
+
+### `handleChangeFilter`
+Updates the filter setting and fetches bathrooms based on the selected filter (all, favorites, or preferences).
 
 ### `handleClick`
 Navigates the user to the `/leavereview` page with `bathroomID` from the selected restroom.
