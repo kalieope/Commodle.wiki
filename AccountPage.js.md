@@ -47,7 +47,7 @@
  - Fetching Preferences: Fetches the user's current preferences from the /users/yourpref/ API endpoint.
 
 ## JS Layout
- - The AccountPage component renders the following UI elements:
+ The AccountPage component renders the following UI elements:
 
  - Profile Header:
  -- Displays the user's email as a welcome message.
@@ -67,14 +67,14 @@
  -- A "Change Password" button submits the new password to Firebase Authentication.
  
 ## Styling
-- The component uses inline styles for quick, scoped styling. Below are some key styling elements:
+The component uses inline styles for quick, scoped styling. Below are some key styling elements:
 
- -- headerStyle: Styles the profile header with centered text, large font size, and padding.
- -- buttonStyleL and buttonStyle: Style the logout and submit buttons with colors and padding.
- -- inputp: Styles the password input field.
- -- preferencesStyle: Styles the preferences section with padding, background color, and shadow.
- -- favsStyle and reviewsStyle: Styles the favorites and reviews sections with scrollable containers, padding, and shadow.
- -- allprefStyle: Styles the section showing the current preferences of the user.
+  - headerStyle: Styles the profile header with centered text, large font size, and padding.
+  - buttonStyleL and buttonStyle: Style the logout and submit buttons with colors and padding.
+  - inputp: Styles the password input field.
+  - preferencesStyle: Styles the preferences section with padding, background color, and shadow.
+  - favsStyle and reviewsStyle: Styles the favorites and reviews sections with scrollable containers, padding, and shadow.
+  - allprefStyle: Styles the section showing the current preferences of the user.
 # Usage
  ## To use the AccountPage component:
 
